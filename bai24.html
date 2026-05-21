@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lab 24 - Landing Page Sự Kiện</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    /* Chỉnh padding body để không bị navbar che khuất do dùng fixed-top */
+    body { padding-top: 56px; }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">TechEvent 2026</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="#home">Trang chủ</a></li>
+          <li class="nav-item"><a class="nav-link" href="#highlights">Nổi bật</a></li>
+          <li class="nav-item"><a class="nav-link" href="#schedule">Lịch trình</a></li>
+          <li class="nav-item"><a class="btn btn-primary ms-lg-3" href="#register">Đăng ký ngay</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section với Carousel (Yêu cầu mở rộng) -->
+  <header id="home">
+    <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-inner">
+        <!-- Slide 1 -->
+        <div class="carousel-item active">
+          <img src="https://picsum.photos/1920/600?random=10" class="d-block w-100" alt="Banner 1" style="object-fit: cover; height: 600px; filter: brightness(50%);">
+          <div class="carousel-caption d-flex flex-column justify-content-center h-100">
+            <h1 class="display-3 fw-bold">Hội thảo Công nghệ Tương lai</h1>
+            <p class="lead">Khám phá các xu hướng AI, Web3 và Cloud Computing mới nhất.</p>
+            <div>
+              <a href="#register" class="btn btn-primary btn-lg mt-3">Tham gia ngay</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Section 1: Điểm nổi bật (Sử dụng Grid và Card) -->
+  <section id="highlights" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="text-center mb-5 fw-bold">Tại sao bạn nên tham gia?</h2>
+      <div class="row g-4 text-center">
+        <div class="col-md-4">
+          <div class="card h-100 border-0 shadow-sm p-4">
+            <h4 class="card-title text-primary">Diễn giả hàng đầu</h4>
+            <p class="card-text mt-3">Giao lưu với các chuyên gia đến từ các tập đoàn công nghệ lớn trên thế giới.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 border-0 shadow-sm p-4">
+            <h4 class="card-title text-primary">Networking</h4>
+            <p class="card-text mt-3">Mở rộng mối quan hệ với hơn 500 lập trình viên và nhà quản lý cấp cao.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 border-0 shadow-sm p-4">
+            <h4 class="card-title text-primary">Thực hành thực tế</h4>
+            <p class="card-text mt-3">Tham gia các workshop code trực tiếp và nhận feedback tại chỗ.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 2: Lịch trình (Sử dụng List Group) -->
+  <section id="schedule" class="py-5">
+    <div class="container">
+      <h2 class="text-center mb-5 fw-bold">Lịch trình Sự kiện</h2>
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <ul class="list-group shadow-sm">
+            <li class="list-group-item d-flex justify-content-between align-items-start p-4">
+              <div class="ms-2 me-auto">
+                <div class="fw-bold fs-5">08:00 - Check-in & Ăn sáng</div>
+                Đón khách, phát thẻ và networking tự do.
+              </div>
+              <span class="badge bg-secondary rounded-pill">Sáng</span>
+            </li>
+            <li class="list-group-item d-flex justify-content-between align-items-start p-4">
+              <div class="ms-2 me-auto">
+                <div class="fw-bold fs-5">09:00 - Tương lai của AI trong Web Development</div>
+                <span class="text-muted">Diễn giả: Nguyễn Văn A - Tech Lead</span>
+              </div>
+              <span class="badge bg-primary rounded-pill">Keynote</span>
+            </li>
+            <li class="list-group-item d-flex justify-content-between align-items-start p-4">
+              <div class="ms-2 me-auto">
+                <div class="fw-bold fs-5">13:30 - Tối ưu hóa UI/UX với Bootstrap 5</div>
+                <span class="text-muted">Diễn giả: Trần Thị B - UI/UX Designer</span>
+              </div>
+              <span class="badge bg-success rounded-pill">Workshop</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 3: Form đăng ký -->
+  <section id="register" class="py-5 bg-primary text-white">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-md-8 col-lg-6 text-center">
+          <h2 class="mb-4">Đăng ký giữ chỗ ngay hôm nay!</h2>
+          <p class="mb-4">Số lượng vé có hạn, hãy nhanh tay điền thông tin bên dưới.</p>
+          
+          <form class="bg-white p-4 rounded shadow text-dark text-start">
+            <div class="mb-3">
+              <label for="fullName" class="form-label fw-bold">Họ và tên</label>
+              <input type="text" class="form-control" id="fullName" placeholder="Nhập tên của bạn" required>
+            </div>
+            <div class="mb-3">
+              <label for="regEmail" class="form-label fw-bold">Email liên hệ</label>
+              <input type="email" class="form-control" id="regEmail" placeholder="name@example.com" required>
+            </div>
+            <div class="mb-4">
+              <label for="ticketType" class="form-label fw-bold">Loại vé</label>
+              <select class="form-select" id="ticketType">
+                <option value="student">Sinh viên (Miễn phí)</option>
+                <option value="standard">Tiêu chuẩn (200.000 VNĐ)</option>
+                <option value="vip">VIP (500.000 VNĐ)</option>
+              </select>
+            </div>
+            <button type="submit" class="btn btn-primary w-100 py-2 fs-5">Xác nhận đăng ký</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white text-center py-4">
+    <div class="container">
+      <p class="mb-0">&copy; 2026 TechEvent. Bản quyền thuộc về CLB Tin Học.</p>
+    </div>
+  </footer>
+
+  <!-- File JS bắt buộc để chạy Carousel, Modal, Navbar toggle trên mobile -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
